@@ -1,0 +1,5 @@
+C:\Users\Aldair\Documents\Visual Studio 2012\Projects\CarrilRapido\bin\Debug\CarrilRapido.exe
+C:\Users\Aldair\Documents\Visual Studio 2012\Projects\CarrilRapido\bin\Debug\CarrilRapido.pdb
+C:\Users\Aldair\Documents\Visual Studio 2012\Projects\CarrilRapido\obj\Debug\CarrilRapido.csprojResolveAssemblyReference.cache
+C:\Users\Aldair\Documents\Visual Studio 2012\Projects\CarrilRapido\obj\Debug\CarrilRapido.exe
+C:\Users\Aldair\Documents\Visual Studio 2012\Projects\CarrilRapido\obj\Debug\CarrilRapido.pdb

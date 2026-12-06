@@ -1,0 +1,43 @@
+CARRIL RÁPIDO  -  Corredor de tres carriles (solo mayores de 18 años)
+======================================================================
+
+REQUISITOS
+- Visual Studio 2012 (C#) con .NET Framework 4.5 (viene incluido).
+- Windows. No necesita instalar paquetes ni archivos de audio: la música
+  se genera por código.
+
+CÓMO ABRIRLO
+1. Descomprime la carpeta completa.
+2. Doble clic en  CarrilRapido.sln  (se abre en Visual Studio 2012).
+3. Presiona F5 para ejecutar.
+   (También puedes compilar con Compilar > Compilar solución y abrir
+   bin\Debug\CarrilRapido.exe)
+
+CÓMO SE JUEGA
+- Al iniciar te pregunta si tienes 18 años o más:  S = sí, N = salir.
+- FLECHAS IZQUIERDA / DERECHA (o A / D)  = cambiar de carril
+- FLECHA ARRIBA, W o ESPACIO             = saltar (barreras bajas)
+- FLECHA ABAJO o S                       = agacharse (barreras altas)
+  (si presionas abajo en el aire, caes rápido y te agachas al aterrizar)
+- Con el ratón: desliza a los lados para cambiar de carril, hacia arriba
+  para saltar, hacia abajo para agacharte; un clic también salta.
+- Muros y trenes no se pueden pasar: cámbiate de carril.
+- Recoge monedas (+10 puntos cada una). La velocidad aumenta con el tiempo
+  y los colores cambian cada cierta distancia.
+- P = pausa     M = música ON/OFF     ESC = menú / salir
+- Si cambias de ventana, el juego se pausa solo.
+- Tu mejor puntaje se guarda en %APPDATA%\CarrilRapido\mejor.txt
+
+ARCHIVOS (todo el código está en español)
+- Programa.cs         Punto de entrada.
+- FormularioJuego.cs  Pantallas, perspectiva, física, colisiones y controles.
+- Entidades.cs        Clases Objeto y Particula, y los tipos de estado.
+- Sintetizador.cs     Música minimalista y sonido de choque generados por código.
+
+PERSONALIZAR (fácil)
+- Dificultad inicial / máxima:  FormularioJuego.cs -> PasoJugando
+                                (650f y 1300f en la línea de "velocidad")
+- Altura del salto:     FormularioJuego.cs -> const float ImpulsoSalto
+- Separación de filas:  FormularioJuego.cs -> "distanciaParaFila +="
+- Colores:              FormularioJuego.cs -> arreglos fondos y acentos
+- Música (acordes):     Sintetizador.cs    -> arreglos acordes y melodia
